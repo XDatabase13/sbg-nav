@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-12-07T07:30:45+09:00",
+  "generated_at": "2026-12-08T07:30:50+09:00",
   "reference_note": "上場株は最新終値、東証銘柄は直近営業日終値。基準は米国市場クローズ後を想定。",
   "status": "complete",
   "market": {
     "arm": {
       "ticker": "ARM",
-      "close": 161.39,
-      "prev_close": 179.63,
-      "date": "2026-12-04",
+      "close": 153.85,
+      "prev_close": 161.39,
+      "date": "2026-12-07",
       "status": "ok"
     },
     "tmus": {
       "ticker": "TMUS",
-      "close": 168.17,
-      "prev_close": 168.72,
-      "date": "2026-12-04",
+      "close": 168.87,
+      "prev_close": 168.17,
+      "date": "2026-12-07",
       "status": "ok"
     },
     "sbkk": {
       "ticker": "9434.T",
       "close": 240.8,
-      "prev_close": 237.7,
-      "date": "2026-12-04",
+      "prev_close": 240.8,
+      "date": "2026-12-07",
       "status": "ok"
     },
     "sbg": {
       "ticker": "9984.T",
-      "close": 3169.0,
-      "prev_close": 3409.0,
-      "date": "2026-12-04",
+      "close": 3127.0,
+      "prev_close": 3169.0,
+      "date": "2026-12-07",
       "status": "ok"
     },
     "usdjpy": {
       "ticker": "USDJPY=X",
-      "close": 160.643,
+      "close": 160.328,
       "prev_close": 160.935,
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "status": "ok"
     }
   },
@@ -53,16 +53,16 @@
       "note": "SBGがQ2決算説明会資料p.20「Q2プロフォーマ」で開示した2026-11-09時点の試算NAV（定義はp.83：Arm・ソフトバンク・Intelは11/9終値、その他の上場株は9/30終値、1ドル=158.34円）。円/株は44.7兆円÷5,699,306,663株で逆算（8/5と同じ方式）。"
     },
     "semi": {
-      "nav_per_share_jpy": 7314,
-      "nav_tn": 41.6893,
-      "sbg_price_jpy": 3169.0,
-      "discount_pct": 56.7
+      "nav_per_share_jpy": 7110,
+      "nav_tn": 40.5268,
+      "sbg_price_jpy": 3127.0,
+      "discount_pct": 56.0
     },
     "official_nav_per_share_jpy": 10499,
-    "sbg_actual_price_jpy": 3169.0,
-    "discount_pct": 69.8,
-    "semi_nav_per_share_jpy": 7314,
-    "semi_discount_pct": 56.7
+    "sbg_actual_price_jpy": 3127.0,
+    "discount_pct": 70.2,
+    "semi_nav_per_share_jpy": 7110,
+    "semi_discount_pct": 56.0
   },
   "openai": {
     "sbg_stake_value_usd_bn": 99.6,
@@ -74,13 +74,13 @@
     "future_note": "OpenAI上場時には日次NAVへの反映に対応予定"
   },
   "nav_breakdown": {
-    "arm_value_tn_jpy": 20.025,
+    "arm_value_tn_jpy": 18.8625,
     "sbkk_value_tn_jpy": 3.4143,
     "tmus_value_tn_jpy": 0.0,
     "unlisted_tn_jpy": 29.55,
-    "holdings_total_tn_jpy": 52.9893,
+    "holdings_total_tn_jpy": 51.8268,
     "net_debt_tn_jpy": 11.3,
-    "semi_nav_tn_jpy": 41.6893
+    "semi_nav_tn_jpy": 40.5268
   },
   "official": {
     "valid_from": "2026-09-30",
@@ -2097,15 +2097,15 @@
       "usdjpy": 160.935
     },
     {
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "nav_epoch": "2026-09-30",
-      "nav_tn": 41.6811,
-      "nav_per_share": 7313,
-      "sbg_price": 3169.0,
-      "discount_pct": 56.7,
-      "arm": 161.39,
+      "nav_tn": 40.519,
+      "nav_per_share": 7109,
+      "sbg_price": 3127.0,
+      "discount_pct": 56.0,
+      "arm": 153.85,
       "sbkk": 240.8,
-      "usdjpy": 160.643
+      "usdjpy": 160.328
     }
   ],
   "snapshots": [
@@ -2143,8 +2143,8 @@
     },
     {
       "label": "latest",
-      "date": "2026-12-06",
-      "arm_tn": 20.0168,
+      "date": "2026-12-07",
+      "arm_tn": 18.8547,
       "sbkk_tn": 3.4143,
       "tmus_tn": 0.0,
       "svf2_tn": 20.07,
@@ -2152,10 +2152,10 @@
       "latam_tn": 0.96,
       "other_tn": 5.07,
       "net_debt_tn": 11.3,
-      "holdings_tn": 52.9811,
-      "nav_tn": 41.6811,
-      "nav_per_share": 7313,
-      "sbg_price": 3169.0
+      "holdings_tn": 51.819,
+      "nav_tn": 40.519,
+      "nav_per_share": 7109,
+      "sbg_price": 3127.0
     }
   ],
   "official_points": [
@@ -2196,7 +2196,7 @@
       "total_tn": 44.7
     }
   ],
-  "timeseries_generated_at": "2026-12-06T22:30:47Z",
+  "timeseries_generated_at": "2026-12-07T22:30:51Z",
   "timeseries_base": {
     "as_of": "2026-03-31",
     "arm_price_usd": 151.27999877929688,
