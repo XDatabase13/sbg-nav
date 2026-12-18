@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-12-18T07:30:41+09:00",
+  "generated_at": "2026-12-19T07:30:40+09:00",
   "reference_note": "上場株は最新終値、東証銘柄は直近営業日終値。基準は米国市場クローズ後を想定。",
   "status": "complete",
   "market": {
     "arm": {
       "ticker": "ARM",
-      "close": 192.6,
-      "prev_close": 170.79,
-      "date": "2026-12-17",
+      "close": 195.25,
+      "prev_close": 192.6,
+      "date": "2026-12-18",
       "status": "ok"
     },
     "tmus": {
       "ticker": "TMUS",
-      "close": 156.48,
-      "prev_close": 154.07,
-      "date": "2026-12-17",
+      "close": 164.96,
+      "prev_close": 156.48,
+      "date": "2026-12-18",
       "status": "ok"
     },
     "sbkk": {
       "ticker": "9434.T",
-      "close": 243.9,
-      "prev_close": 241.0,
-      "date": "2026-12-17",
+      "close": 245.9,
+      "prev_close": 243.9,
+      "date": "2026-12-18",
       "status": "ok"
     },
     "sbg": {
       "ticker": "9984.T",
-      "close": 4189.0,
-      "prev_close": 3766.0,
-      "date": "2026-12-17",
+      "close": 4229.0,
+      "prev_close": 4189.0,
+      "date": "2026-12-18",
       "status": "ok"
     },
     "usdjpy": {
       "ticker": "USDJPY=X",
-      "close": 161.511,
-      "prev_close": 161.793,
-      "date": "2026-12-17",
+      "close": 161.779,
+      "prev_close": 162.144,
+      "date": "2026-12-18",
       "status": "ok"
     }
   },
@@ -53,15 +53,15 @@
       "note": "SBGがQ2決算説明会資料p.20「Q2プロフォーマ」で開示した2026-11-09時点の試算NAV（定義はp.83：Arm・ソフトバンク・Intelは11/9終値、その他の上場株は9/30終値、1ドル=158.34円）。円/株は44.7兆円÷5,699,306,663株で逆算（8/5と同じ方式）。"
     },
     "semi": {
-      "nav_per_share_jpy": 8164,
-      "nav_tn": 46.5296,
-      "sbg_price_jpy": 4189.0,
+      "nav_per_share_jpy": 8248,
+      "nav_tn": 47.0112,
+      "sbg_price_jpy": 4229.0,
       "discount_pct": 48.7
     },
     "official_nav_per_share_jpy": 10499,
-    "sbg_actual_price_jpy": 4189.0,
-    "discount_pct": 60.1,
-    "semi_nav_per_share_jpy": 8164,
+    "sbg_actual_price_jpy": 4229.0,
+    "discount_pct": 59.7,
+    "semi_nav_per_share_jpy": 8248,
     "semi_discount_pct": 48.7
   },
   "openai": {
@@ -74,13 +74,13 @@
     "future_note": "OpenAI上場時には日次NAVへの反映に対応予定"
   },
   "nav_breakdown": {
-    "arm_value_tn_jpy": 24.806,
-    "sbkk_value_tn_jpy": 3.4737,
+    "arm_value_tn_jpy": 25.2492,
+    "sbkk_value_tn_jpy": 3.512,
     "tmus_value_tn_jpy": 0.0,
     "unlisted_tn_jpy": 29.55,
-    "holdings_total_tn_jpy": 57.8296,
+    "holdings_total_tn_jpy": 58.3112,
     "net_debt_tn_jpy": 11.3,
-    "semi_nav_tn_jpy": 46.5296
+    "semi_nav_tn_jpy": 47.0112
   },
   "official": {
     "valid_from": "2026-09-30",
@@ -2187,13 +2187,24 @@
     {
       "date": "2026-12-17",
       "nav_epoch": "2026-09-30",
-      "nav_tn": 46.5198,
-      "nav_per_share": 8162,
+      "nav_tn": 46.6323,
+      "nav_per_share": 8182,
       "sbg_price": 4189.0,
-      "discount_pct": 48.7,
+      "discount_pct": 48.8,
       "arm": 192.6,
       "sbkk": 243.9,
-      "usdjpy": 161.511
+      "usdjpy": 162.144
+    },
+    {
+      "date": "2026-12-18",
+      "nav_epoch": "2026-09-30",
+      "nav_tn": 47.0012,
+      "nav_per_share": 8246,
+      "sbg_price": 4229.0,
+      "discount_pct": 48.7,
+      "arm": 195.25,
+      "sbkk": 245.9,
+      "usdjpy": 161.779
     }
   ],
   "snapshots": [
@@ -2231,19 +2242,19 @@
     },
     {
       "label": "latest",
-      "date": "2026-12-17",
-      "arm_tn": 24.7961,
-      "sbkk_tn": 3.4737,
+      "date": "2026-12-18",
+      "arm_tn": 25.2392,
+      "sbkk_tn": 3.512,
       "tmus_tn": 0.0,
       "svf2_tn": 20.07,
       "svf1_tn": 3.45,
       "latam_tn": 0.96,
       "other_tn": 5.07,
       "net_debt_tn": 11.3,
-      "holdings_tn": 57.8198,
-      "nav_tn": 46.5198,
-      "nav_per_share": 8162,
-      "sbg_price": 4189.0
+      "holdings_tn": 58.3012,
+      "nav_tn": 47.0012,
+      "nav_per_share": 8246,
+      "sbg_price": 4229.0
     }
   ],
   "official_points": [
@@ -2284,7 +2295,7 @@
       "total_tn": 44.7
     }
   ],
-  "timeseries_generated_at": "2026-12-17T22:30:42Z",
+  "timeseries_generated_at": "2026-12-18T22:30:41Z",
   "timeseries_base": {
     "as_of": "2026-03-31",
     "arm_price_usd": 151.27999877929688,
